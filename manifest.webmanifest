@@ -1,0 +1,81 @@
+{
+  "name": "Run Buddy Arcade",
+  "short_name": "Arcade",
+  "description": "Pixel arcade: racing, claw machine, puzzles and more. Free and unlimited.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#120a24",
+  "theme_color": "#120a24",
+  "shortcuts": [
+    {
+      "name": "Grand Prix",
+      "short_name": "Grand Prix",
+      "url": "./index.html?game=racer",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Claw King",
+      "short_name": "Claw King",
+      "url": "./index.html?game=claw",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Coin Push",
+      "short_name": "Coin Push",
+      "url": "./index.html?game=push",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Neon Dash",
+      "short_name": "Neon Dash",
+      "url": "./index.html?game=arc",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
